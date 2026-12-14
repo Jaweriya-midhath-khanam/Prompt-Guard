@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works | Prompt Guard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Animated Space Background -->
+<canvas id="spaceCanvas"></canvas>
+
+<!-- Ambient Background Music -->
+<audio id="backgroundMusic" loop>
+    <source src="assets/space-music.mp3" type="audio/mpeg">
+</audio>
+
+
+<nav class="navbar">
+    <a href="index.html" class="logo">PROMPT<span>GUARD</span></a>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="scanner.html">Scanner</a>
+        <a href="working.html" class="active">How It Works</a>
+        <a href="about.html">About Us</a>
+    </div>
+
+    <div class="local-status">● Local Protection</div>
+</nav>
+
+<header class="page-header">
+    <div class="container">
+        <span class="tag">SYSTEM WORKFLOW</span>
+        <h1>How It <span class="gradient-text">Works</span></h1>
+        <p>Understand how Prompt Guard detects and masks supported sensitive information.</p>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <div>
+                    <h3>User Input</h3>
+                    <p>The user enters or pastes a prompt into the scanner.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <div>
+                    <h3>Text Scanning</h3>
+                    <p>The browser processes the entered text locally.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <div>
+                    <h3>Sensitive Data Detection</h3>
+                    <p>Pattern-matching rules search for supported information such as email addresses, mobile numbers, PAN-like formats and other identifiers.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <div>
+                    <h3>Detection Review</h3>
+                    <p>Possible matches are displayed so users can review the detected information.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">05</div>
+                <div>
+                    <h3>Warning Display</h3>
+                    <p>The interface informs the user when supported sensitive patterns are detected.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">06</div>
+                <div>
+                    <h3>Data Masking</h3>
+                    <p>The user can replace detected values with placeholders such as [SENSITIVE_DATA_1].</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">07</div>
+                <div>
+                    <h3>User Approval</h3>
+                    <p>The user reviews the modified prompt and decides whether to copy and share it.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2 class="section-title" style="text-align:center;">
+            System <span class="gradient-text">Architecture</span>
+        </h2>
+
+        <p class="section-description" style="margin: 0 auto 35px; text-align:center;">
+            A browser-based workflow designed to keep prompt scanning local.
+        </p>
+
+        <div class="architecture">
+
+            <div>USER INPUT</div>
+            <div class="arrow">↓</div>
+
+            <div>TEXT SCANNER</div>
+            <div class="arrow">↓</div>
+
+            <div>SENSITIVE DATA DETECTOR</div>
+            <div class="arrow">↓</div>
+
+            <div>REGEX / PATTERN MATCHING</div>
+            <div class="arrow">↓</div>
+
+            <div>DETECTION RESULTS</div>
+            <div class="arrow">↓</div>
+
+            <div>WARNING SYSTEM</div>
+            <div class="arrow">↓</div>
+
+            <div>DATA MASKING ENGINE</div>
+            <div class="arrow">↓</div>
+
+            <div>PROTECTED PROMPT</div>
+            <div class="arrow">↓</div>
+
+            <div>USER REVIEW & APPROVAL</div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <span>Sensitive-Data Prompt Guard</span>. Privacy begins with awareness.</p>
+</footer>
+
+</body>
+<script src="js/effects.js"></script>
+</html>

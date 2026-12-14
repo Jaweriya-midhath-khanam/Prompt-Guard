@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Security Scanner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Animated Space Background -->
+<canvas id="spaceCanvas"></canvas>
+
+<!-- Ambient Background Music -->
+<audio id="backgroundMusic" loop>
+    <source src="assets/space-music.mp3" type="audio/mpeg">
+</audio>
+
+
+<nav class="navbar">
+    <a href="index.html" class="logo">PROMPT<span>GUARD</span></a>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="scanner.html" class="active">Scanner</a>
+        <a href="working.html">How It Works</a>
+        <a href="about.html">About Us</a>
+    </div>
+
+    <div class="local-status">● Local Protection</div>
+</nav>
+
+<header class="page-header">
+    <div class="container">
+        <span class="tag">PRIVATE PROMPT ANALYSIS</span>
+        <h1>Prompt Security <span class="gradient-text">Scanner</span></h1>
+        <p>Scan your prompt and review supported sensitive information before sharing.</p>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+
+        <div class="scanner-box">
+
+            <label for="promptInput">Enter or paste your prompt</label>
+
+            <textarea
+                id="promptInput"
+                placeholder="Example: My name is Rahul Sharma. My email is rahul@example.com and my phone number is 9876543210."
+            ></textarea>
+
+            <div class="scanner-actions">
+                <button class="btn btn-primary" id="scanBtn">
+                    Scan Prompt
+                </button>
+
+                <button class="btn btn-secondary" id="maskBtn">
+                    Mask All
+                </button>
+
+                <button class="btn btn-secondary" id="clearBtn">
+                    Clear
+                </button>
+            </div>
+
+            <div id="status" class="status-box">
+                Ready to scan. Enter a prompt to begin.
+            </div>
+
+            <div class="results">
+                <h3>Detection Results</h3>
+                <div id="resultsList">
+                    <p class="small-note">No scan performed yet.</p>
+                </div>
+            </div>
+
+            <div style="margin-top:30px;">
+                <label for="protectedPrompt">Protected Prompt</label>
+
+                <textarea
+                    id="protectedPrompt"
+                    placeholder="Your masked prompt will appear here..."
+                    readonly
+                ></textarea>
+
+                <button class="btn btn-primary" id="copyBtn">
+                    Copy Protected Prompt
+                </button>
+            </div>
+
+            <p class="small-note">
+                Note: This prototype detects supported text patterns.
+                It does not guarantee that a prompt contains no sensitive
+                information. Review your text before sharing it.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <span>Sensitive-Data Prompt Guard</span>. Privacy begins with awareness.</p>
+</footer>
+
+
+</body>
+<script src="js/effects.js"></script>
+<script src="js/scanner.js"></script>
+</html>
